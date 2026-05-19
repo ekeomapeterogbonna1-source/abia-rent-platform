@@ -1,0 +1,1 @@
+A rental marketplace web app for Abia State where landlords can post houses, rooms, and shops, and tenants can search and contact them. Built with Next.js, Firebase/Supabase, and designed for real-world property listings and scalable growth.
